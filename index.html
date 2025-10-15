@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="header-principal">
+      <div class="menu">
+        <!-- Logo -->
+        <div class="logo">Nguema Essima</div>
+
+        <!-- Menu burger -->
+        <div class="toggle">
+          <i class="fa-solid fa-bars ouvrir"></i>
+          <i class="fa-solid fa-circle-xmark fermer"></i>
+        </div>
+
+        <!--Menu de navigation-->
+        <nav class="menu-principal">
+          <div class="titre-menu">
+            <h3>Menu</h3>
+          </div>
+          <ul>
+            <li><a href="#" id="active">Accueil</a></li>
+            <li><a class="#apropos" href="#apropos">A propos</a></li>
+            <li><a href="#projet">Projets</a></li>
+            <li><a href="#mes-competences">Compétences</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- hero section -->
+      <div class="intro">
+        <div class="intro-texte">
+          <h1 id="titre" class="titre">
+            Salut, moi c'est Chiny ! Passionné de développement, j'aime créer et
+            innover avec le code.
+          </h1>
+          <div class="reseaux">
+            <a href="#" title="Facebook"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a href="#" title="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" title="Whatsapp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+            <a href="#" title="Github"><i class="fa-brands fa-github"></i></a>
+          </div>
+          <a href="#projet"
+            ><button class="btn-decouvrir">Découvrir mes projets</button></a
+          >
+        </div>
+        <div class="intro-image">
+          <img
+            src="images/web (1).png"
+            alt="Illustration du développement web"
+          />
+        </div>
+      </div>
+    </header>
+
+    <!-- Section à propos -->
+    <section id="apropos" class="apropos">
+      <h2 class="titre">A propos</h2>
+      <div class="content">
+        <div class="texte-btn">
+          <p class="texte">
+            Je suis Chiny, étudiant en Informatique de Gestion et passionné par
+            le développement web. J’aime concevoir des interfaces dynamiques et
+            explorer le monde du numérique. Actuellement, j'ai de bonnes bases
+            HTML, CSS et JavaScript, et je continue d’apprendre de nouvelles
+            technologies pour élargir mes compétences. Mon objectif est de
+            devenir un développeur capable de créer des applications web
+            performantes et intuitives. Curieux et toujours en quête
+            d’apprentissage, je prends plaisir à relever de nouveaux défis à
+            travers le code.
+          </p>
+
+          <a href="mon cv.pdf" class="btn-telecharger">Télécharger mon CV</a>
+        </div>
+        <div class="image">
+          <img src="images/chiny.png" alt="Photo de Chiny" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Section projet -->
+    <section id="projet" class="projets">
+      <h2 class="titre">Mes projets</h2>
+      <div class="mes-projets">
+        <div class="projet projet3">
+          <div><i class="fa-solid fa-address-card"></i></div>
+          <h3 class="titre-projet">Recherche de pièces administratives</h3>
+          <p>
+            Notre plateforme aide les citoyens à retrouver leurs pièces
+            administratives perdues, renforçant mes compétences en gestion de
+            données.
+          </p>
+          <a
+            class="btn-visiter"
+            href="https://chinyndong.github.io/personal-site/"
+            >visiter</a
+          >
+        </div>
+
+        <div class="projet projet2">
+          <div><i class="fa-solid fa-images"></i></div>
+          <h3 class="titre-projet">
+            Apprenons à mettre en place une calculatrice
+          </h3>
+          <p>
+            Ce projet m'a permis de maitriser certaines bases en particulier sur
+            le DOM
+          </p>
+          <a
+            class="btn-visiter"
+            href="https://nguemaessimachiny.github.io/ma_calculatrice/"
+            >visiter</a
+          >
+        </div>
+
+        <div class="projet projet3">
+          <div><i class="fa-solid fa-book-open-reader"></i></div>
+          <h3 class="titre-projet">Validation d'un formulaire</h3>
+          <p>
+            J'apprends à valider les formulaires du coté client afin de garantir
+            l'expérience utilisateur.
+          </p>
+          <a
+            class="btn-visiter"
+            href=" https://nguemaessimachiny.github.io/Validation-formulaire/"
+            >visiter</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Mes compétences -->
+    <section id="mes-competences" class="mes-competences">
+      <h2 class="titre">Mes compétences</h2>
+      <div class="formulaires">
+        <div class="conteneurGauche">
+          <form id="formulaire">
+            <h3>Savoir-etre</h3>
+            <div>
+              <label for="adaptation">Adaptabilité</label>
+              <input
+                type="range"
+                name="adaptation"
+                min="0"
+                maxlength="100"
+                value="80"
+              />
+            </div>
+            <div>
+              <label for="ecoute">Ecoute active</label>
+              <input
+                type="range"
+                name="ecoute"
+                min="0"
+                maxlength="100"
+                value="80"
+              />
+            </div>
+            <div>
+              <label for="rigueur">Rigueur</label>
+              <input
+                type="range"
+                name="rigueur"
+                min="0"
+                maxlength="100"
+                value="90"
+              />
+            </div>
+            <div>
+              <label for="autonomie">Autonomie</label>
+              <input
+                type="range"
+                name="autonomie"
+                min="0"
+                maxlength="100"
+                value="75"
+              />
+            </div>
+            <div>
+              <label for="travail-equipe">Esprit d'équipe</label>
+              <input
+                type="range"
+                name="travail-equipe"
+                min="0"
+                maxlength="100"
+                value="70"
+              />
+            </div>
+          </form>
+        </div>
+        <div class="conteneurDroit">
+          <form id="formulaire">
+            <h3>Savoir-faire</h3>
+            <div>
+              <label for="html">HTML</label>
+              <input
+                type="range"
+                name="html"
+                min="0"
+                maxlength="100"
+                value="80"
+              />
+            </div>
+            <div>
+              <label for="css">CSS</label>
+              <input
+                type="range"
+                name="css"
+                min="0"
+                maxlength="100"
+                value="70"
+              />
+            </div>
+            <div>
+              <label for="js">JS</label>
+              <input
+                type="range"
+                name="js"
+                min="0"
+                maxlength="100"
+                value="20"
+              />
+            </div>
+            <div>
+              <label for="scrum-agile">SCRUM</label>
+              <input
+                type="range"
+                name="scrum-agile"
+                min="0"
+                maxlength="100"
+                value="40"
+              />
+            </div>
+            <div>
+              <label for="mcd">MCD</label>
+              <input
+                type="range"
+                name="mcd"
+                min="0"
+                maxlength="100"
+                value="50"
+              />
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section contact -->
+    <section id="contact" class="contact">
+      <h2 class="titre">Contactez-moi</h2>
+      <!-- Formulaire de contacte -->
+      <form name="monFormulaire" id="monFormulaire">
+        <div class="nom-prenom">
+          <input
+            type="text"
+            name="nom"
+            id="nom"
+            class="input"
+            placeholder="Votre nom"
+            required
+          />
+          <input
+            type="text"
+            name="prenom"
+            id="prenom"
+            class="input"
+            placeholder="Votre prénom"
+            required
+          />
+        </div>
+        <div class="contacts">
+          <input
+            type="email"
+            name="email"
+            id="email"
+            class="input"
+            placeholder="Votre email"
+          />
+          <input
+            type="number"
+            name="numero"
+            id="numero"
+            class="input"
+            placeholder="Votre numéro"
+          />
+        </div>
+        <textarea
+          name="message"
+          id="message"
+          placeholder="Contactez-nous pour des projets"
+        ></textarea>
+        <button type="submit" class="btn-envoyer">Envoyer</button>
+      </form>
+      <div id="map" class="map" style="height: 400px; width: 100%"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      &copy; 2025 Nguema Essima Chiny - Tous droits réservés
+    </footer>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

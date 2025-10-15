@@ -1,0 +1,707 @@
+*{
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    outline: none;
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+:root{
+    --bg-color:#1f242d;
+    --second-bg-color: #323946;
+    --text-color:#fff;
+    --main-color:#0ef;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: var(--bg-color);
+    color: var(--text-color);
+    background: var(--bg-color);
+}
+
+/* Header */
+.header-principal{
+    height: 90vh;
+    background: var(--bg-color);
+    /* background-color: lightblue; */
+}
+
+/* menu */
+.header-principal .menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px; 
+    align-items: center; 
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: var(--bg-color);
+}
+
+.menu .menu-principal ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.menu .menu-principal ul li a{
+    color: #fff;
+    transition: border-bottom 0.2s ease-in;
+    padding: 5px;
+    font-size: 1.1rem;
+}
+
+.menu .menu-principal ul li a:hover{
+    border-bottom: 1px solid var(--main-color);
+    color: var(--main-color);
+    border-radius: 4px;
+}
+
+#active{
+    color: var(--main-color);
+}
+
+.menu .logo{
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+/* Menu burger : ici on fait disparaitre la barre lorsque nous sommes sur grand écran */
+.toggle{
+    display: none;
+}
+
+/* Il y a un titre menu qui s'affiche lorsue nous sommes mobile */
+.titre-menu{
+    display: none;
+}
+
+/* hero section */
+.intro{
+    display: flex;
+    justify-content: space-around;
+    height: 100%;
+    gap: 30px;
+    align-items: center;
+    padding: 100px 80px 0;
+}
+
+.intro .intro-texte{
+    text-align: center;
+    width: 60%;
+}
+
+#titre{
+    text-align: center;
+    font-size: 1.7rem;
+}
+
+
+.intro img{
+    box-shadow: 15px 15px 15px var(--main-color);
+    width: 100%;
+}
+
+.btn-decouvrir{
+    padding: 0.8rem;
+    cursor: pointer;
+    background: var(--main-color);
+    border: none;
+    border-radius: 30px;
+    animation: btn-shadow 1s ease infinite alternate;
+    box-shadow: 0 0 15px var(--main-color);
+    margin-top: 1.2rem;
+}
+
+.reseaux{
+    margin-top: 20px;
+}
+
+.fa-brands{
+    font-size: 2rem;
+    margin-right: 0.5rem;
+    color: var(--main-color);
+}
+
+.fa-brands:hover{
+    text-shadow: 0 0 15px #0ef;
+}
+
+
+/* Animation sur l'image */
+.anime-droite{
+    animation: versGauche 0.8s ease-out;
+}
+
+.anime-gauche{
+    animation: versDroite 0.8s ease-out;
+}
+
+/* Faire translater l'image de la droite vers la position initiale */
+@keyframes versGauche{
+    0%{
+        transform: translateX(500px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+
+/* Faire translater la présentation de la gauche vers la position initiale */
+@keyframes versDroite{
+    0%{
+        transform: translateX(-500px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+
+/* Section à propos */
+
+.apropos{
+    background: var(--second-bg-color);
+    text-align: center;
+    padding: 100px 80px;
+    margin-bottom: 50px;
+}
+
+.titre{
+    font-size: 1.7rem;
+}
+
+.animation-h2{
+    animation: titre-apropos 0.8s ease;
+
+}
+
+.content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.content .texte-btn{
+    flex-basis: 60%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding: 20px 0 0;
+}
+
+.content .texte{
+    text-align: justify;
+    font-size: 1.1rem;
+    animation: translate-image 1s ease;
+}
+
+
+.btn-telecharger{
+    background: var(--main-color);
+    animation: btn-shadow 1s ease infinite alternate;
+    padding: 0.8rem;
+    border-radius: 30px;
+    color: #1f242d;
+}
+
+.image{
+    flex-basis: 13em;
+}
+
+.image img{
+    border-radius: 100px;
+    width: 100%;
+    height: auto;
+    border: 4px solid var(--main-color);
+    box-shadow: 0 0 30px var(--main-color);
+    animation: animation-image 1s ease-in infinite alternate;
+}
+
+@keyframes btn-shadow{
+    0%{
+        box-shadow: 0 0 30px var(--main-color);
+    }
+    100%{
+        box-shadow: none;
+    }
+}
+
+/* Animation de mon image à la section à propos */
+
+@keyframes animation-image{
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(-50px);
+    }
+}
+
+/* Animation bouton télécharger */
+@keyframes translate-image{
+    0%{
+        transform: translateX(-500px);
+    }
+
+    100%{
+        transform: translateX(0);
+    }
+}
+
+@keyframes titre-apropos{
+    0%{
+        transform: translateX(500px);
+    }
+
+    100%{
+        transform: translateX(0);
+    }
+}
+
+
+/* Section projets */
+.projets{
+    background: var(--bg-color);
+    padding: 80px 80px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.mes-projets{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.projet{
+    flex-basis: 280px;
+    flex-grow: 1;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--second-bg-color);
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+    animation: animation-projets 0.8s ease-in;
+}
+
+.projet p{
+    font-size: 1rem;
+}
+
+.projet:hover{
+    transform: scale(1.1);
+}
+
+/* Animation pour les projets */
+@keyframes animation-projets{
+    0%{
+        transform: scale(0);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+
+/* icone */
+.fa-solid{
+    font-size: 2rem;
+    color: var(--main-color);
+}
+
+/* Bouton visiter */
+.btn-visiter{
+    animation: btn-shadow 1s ease infinite alternate;
+    background: var(--main-color);
+    border-radius: 20px;
+    padding: 0.5rem 1.5rem;
+    color: var(--bg-color);
+}
+
+/* Section mes compétences */
+.mes-competences{
+    text-align: center;
+    padding: 80px 80px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: var(--bg-color);
+}
+
+.formulaires{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.formulaires div{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 20px 0 20px;
+    margin-bottom: 10px;
+}
+
+
+ input[type="range"]{
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#formulaire{
+    flex-grow: 1;
+    background: var(--second-bg-color);
+    border-radius: 10px;
+    width: 100%;
+}
+
+.conteneurGauche{
+    animation: formGauche 1s ease;
+    flex-grow: 1;
+}
+
+
+.conteneurDroit{
+    animation: formDroit 1s ease;
+    flex-grow: 1;
+}
+
+@keyframes formGauche{
+    0%{
+        transform: translateX(-500px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+
+@keyframes formDroit{
+    0%{
+        transform: translateX(500px);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+
+/* Section contact */
+.contact{
+    text-align: center;
+    background: var(--bg-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 80px;
+}
+
+#monFormulaire{
+    /* background: var(--second-bg-color); */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    gap: 5px;
+    border-radius: 10px;
+}
+
+textarea{
+    width: 100%;
+    height: 200px;
+    margin-top: 7px;
+    padding: 20px 20px 15px;
+    font-size: 20px;
+    border-radius: 5px;
+    background: var(--second-bg-color);
+    color: var(--text-color);
+}
+
+
+.btn-envoyer{
+    margin-top: 20px;
+    padding: 0.6rem 1.2rem;
+    font-size: 17px;
+    border-radius: 30px;
+    border: none;
+    background: var(--main-color);
+    animation: btn-shadow 1s ease infinite alternate;
+    cursor: pointer;
+}
+
+.contact input{
+    width: 300px;
+    padding: 8px 20px;
+    /* margin-top: 10px; */
+    font-size: 17px;
+    border-radius: 5px;
+    background: var(--second-bg-color);
+    color: var(--text-color);
+}
+
+/* Carte goggle map */
+
+#map {
+    width: 100%;
+    height: 500px; /* Ajuste la hauteur selon tes besoins */
+}
+
+/* Footer */
+.footer{
+    padding: 20px;
+    font-size: 1.2rem;
+    background: var(--second-bg-color);
+    text-align: center;
+}
+
+
+/* Média queries */
+@media screen and (max-width: 991px){
+    .toggle{
+        display: block;
+        cursor: pointer;
+    }
+
+    .ouvrir{
+        display: block;
+        color: var(--text-color);
+        padding: 0.3rem;
+    }
+
+    .fermer{
+        display: none;
+        color: var(--text-color);
+        cursor: pointer;
+        padding: 0.3rem;
+    }
+
+    .open .ouvrir{
+        display: none;
+    }
+
+    .open .fermer{
+        display: block;
+    }
+
+
+     .menu-principal{
+        position: absolute;
+        top: 0;
+        left: 0;
+        background: var(--bg-color);
+        width: 60%;
+        height: 100vh;
+        padding: 0 15px;
+        transform: translateX(-100%);
+        transition: transform 0.8s;
+        z-index: 20;
+    }
+
+    #titre{
+        font-size: 1.3rem;
+        width: 70%;
+    }
+
+    .open .menu-principal{
+        display: block;
+        transform: translateX(0);
+    }
+
+    .header-principal .menu{
+        padding: 20px;
+    }
+
+    .menu-principal ul{
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .menu-principal ul li{
+        margin-top: 10px;
+        background: var(--second-bg-color);
+        padding: 1rem;
+    }
+
+    .menu .menu-principal ul li a:hover{
+        border: none;
+    }
+    
+
+    .titre-menu{
+        display: block;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .titre-menu h3{
+        font-size: 1.5rem;
+    }
+
+    .fermer{
+        color: var(--text-color);
+        cursor: pointer;
+        padding: 0.3rem;
+    }
+
+    .intro{
+        padding: 0;
+        gap: 0;
+    }
+
+    .intro-texte{
+        flex: 1;
+        padding: 50px 20px;
+        text-align: center;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .intro img{
+        display: none;
+    }
+
+    .apropos{
+        padding: 10px 0 20px;
+    }
+
+    .btn-telecharger, .btn-decouvrir{
+        font-size: 1rem;
+    }
+
+    .projets{
+        padding: 0 40px;
+        margin: 0;
+    }
+
+    .content .texte{
+        font-family: "Dancing Script", cursive;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+        font-size: 1.5rem;
+    }
+
+    .projet{
+        flex-basis: 150px;
+    }
+
+    .projet:hover{
+        transform: none;
+    }
+
+    .btn-visiter{
+        font-size: 1.2rem;
+    }
+
+    .mes-competences{
+        padding: 30px 20px;
+    }
+
+    .reseaux{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 869px){
+    .contact{
+        padding: 0 20px;
+    }
+
+    .contact input{
+        width: 100%;
+    }
+
+    .nom-prenom, .contacts{
+        display: flex;
+    }
+    .projet{
+        flex-basis: 100%;
+    }
+
+    .content{
+        padding: 10px 0;
+        flex-direction: row;
+        flex-wrap: wrap-reverse;
+        padding: 20px 20px;
+    }
+
+    .texte-btn{
+        width: 100%;
+        flex: 1;
+    }
+
+    .content .texte{
+        font-size: 1.5rem;
+        padding: 2rem 2.1rem;
+        margin: 0;
+    }
+
+    .image{
+        flex-basis: 50rem;
+        padding: 10px 0;
+    }
+
+    .image img{
+       animation: none;
+       width: 13em;
+    }
+
+    .btn-telecharger{
+        font-size: 1rem;
+    }
+
+    .map{
+        margin-bottom: 20px;
+        z-index: 10;
+    }
+}
+
+@media screen and (max-width: 600px){
+    #titre{
+        font-size: 1.5rem;
+        width: 100%;
+    }
+
+    #monFormulaire{
+        width: 100%;
+    }
+
+    .nom-prenom, .contacts{
+        flex-direction: column;
+        width: 100%;
+        gap: 5px;
+    }
+
+    .menu .logo{
+        font-size: 1.2rem;
+    }
+
+    .header-principal .menu{
+        flex: 1;
+    }
+    
+
+    .menu-principal{
+        width: 70%;
+    }
+}
+
